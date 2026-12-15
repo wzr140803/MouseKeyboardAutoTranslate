@@ -1,0 +1,68 @@
+{
+  "steps": [
+    {
+      "type": "loop",
+      "loop_type": "开始",
+      "count": 3
+    },
+    {
+      "type": "mouse_move",
+      "x": 559,
+      "y": 256,
+      "click": false,
+      "click_type": "单击"
+    },
+    {
+      "type": "loop",
+      "loop_type": "开始",
+      "count": 10
+    },
+    {
+      "type": "mouse_move",
+      "x": 560,
+      "y": 256,
+      "click": true,
+      "click_type": "双击",
+      "use_step": true,
+      "step_direction": "Y坐标",
+      "step_value": "25"
+    },
+    {
+      "type": "text",
+      "text": "1"
+    },
+    {
+      "type": "loop",
+      "loop_type": "结束",
+      "count": 1
+    },
+    {
+      "type": "loop",
+      "loop_type": "结束",
+      "count": 1
+    }
+  ],
+  "hotkey": "F10",
+  "get_pos_hotkey": "F11",
+  "exec_mode": "count",
+  "interval": "2000",
+  "count": "3",
+  "step_settings": {
+    "enabled": true,
+    "direction": "Y坐标",
+    "value": "25"
+  },
+  "template_settings": {
+    "current_template": "",
+    "preset_templates": [
+      "{1}_{2}_{3}",
+      "{1}_{2}",
+      "{2}_{1}",
+      "{1}_111_{2}",
+      "{1}-{2}-{3}",
+      "{1},{2},{3}",
+      "[{1}]{2}({3})"
+    ],
+    "selected_preset_index": 0
+  }
+}

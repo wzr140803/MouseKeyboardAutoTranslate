@@ -1,0 +1,91 @@
+{
+  "steps": [
+    {
+      "type": "wait",
+      "time": 500
+    },
+    {
+      "type": "mouse_move",
+      "x": 400,
+      "y": 400,
+      "click": true,
+      "click_type": "单击"
+    },
+    {
+      "type": "wait",
+      "time": 300
+    },
+    {
+      "type": "text",
+      "text": "新版规则测试"
+    },
+    {
+      "type": "wait",
+      "time": 300
+    },
+    {
+      "type": "hotkey",
+      "keys": [
+        "ctrl",
+        "a"
+      ]
+    },
+    {
+      "type": "wait",
+      "time": 300
+    },
+    {
+      "type": "scroll",
+      "direction": "up",
+      "amount": 2
+    },
+    {
+      "type": "wait",
+      "time": 300
+    },
+    {
+      "type": "key_press",
+      "key": "backspace",
+      "key_type": "单击"
+    },
+    {
+      "type": "wait",
+      "time": 300
+    },
+    {
+      "type": "mouse_drag",
+      "start_x": 200,
+      "start_y": 200,
+      "end_x": 600,
+      "end_y": 200,
+      "duration_ms": 300
+    },
+    {
+      "type": "wait",
+      "time": 500
+    }
+  ],
+  "hotkey": "F10",
+  "get_pos_hotkey": "F9",
+  "exec_mode": "count",
+  "interval": "2000",
+  "count": "1",
+  "step_settings": {
+    "enabled": true,
+    "direction": "Y坐标",
+    "value": "50"
+  },
+  "template_settings": {
+    "current_template": "{1}_{2}_{3}",
+    "preset_templates": [
+      "{1}_{2}_{3}",
+      "{1}_{2}",
+      "{2}_{1}",
+      "{1}_111_{2}",
+      "{1}-{2}-{3}",
+      "{1},{2},{3}",
+      "[{1}]{2}({3})"
+    ],
+    "selected_preset_index": 1
+  }
+}

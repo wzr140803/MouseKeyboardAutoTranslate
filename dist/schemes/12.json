@@ -1,0 +1,150 @@
+{
+  "steps": [
+    {
+      "type": "wait",
+      "time": 200
+    },
+    {
+      "type": "mouse_move",
+      "x": 144,
+      "y": 285,
+      "click": false,
+      "click_type": "单击"
+    },
+    {
+      "type": "wait",
+      "time": 200
+    },
+    {
+      "type": "mouse_click",
+      "button": "left",
+      "click_type": "单击"
+    },
+    {
+      "type": "text",
+      "text": "1111111111111111",
+      "clipboard_mode": false
+    },
+    {
+      "type": "wait",
+      "time": 200
+    },
+    {
+      "type": "wait",
+      "time": 200
+    },
+    {
+      "type": "hotkey",
+      "keys": [
+        "down"
+      ]
+    },
+    {
+      "type": "wait",
+      "time": 200
+    },
+    {
+      "type": "hotkey",
+      "keys": [
+        "down"
+      ]
+    },
+    {
+      "type": "wait",
+      "time": 200
+    },
+    {
+      "type": "hotkey",
+      "keys": [
+        "down"
+      ]
+    },
+    {
+      "type": "wait",
+      "time": 200
+    },
+    {
+      "type": "hotkey",
+      "keys": [
+        "down"
+      ]
+    },
+    {
+      "type": "wait",
+      "time": 200
+    },
+    {
+      "type": "hotkey",
+      "keys": [
+        "down"
+      ]
+    },
+    {
+      "type": "wait",
+      "time": 200
+    },
+    {
+      "type": "mouse_move",
+      "x": 144,
+      "y": 285,
+      "click": false,
+      "click_type": "单击"
+    },
+    {
+      "type": "wait",
+      "time": 200
+    },
+    {
+      "type": "mouse_click",
+      "button": "left",
+      "click_type": "单击"
+    },
+    {
+      "type": "text",
+      "text": "1111111111111111",
+      "clipboard_mode": false
+    },
+    {
+      "type": "hotkey",
+      "keys": [
+        "return"
+      ]
+    },
+    {
+      "type": "wait",
+      "time": 200
+    },
+    {
+      "type": "text",
+      "text": "1111111111111111",
+      "clipboard_mode": false
+    },
+    {
+      "type": "wait",
+      "time": 200
+    }
+  ],
+  "hotkey": "F10",
+  "get_pos_hotkey": "F11",
+  "exec_mode": "count",
+  "interval": "2000",
+  "count": "1",
+  "step_settings": {
+    "enabled": false,
+    "direction": "Y坐标",
+    "value": "25"
+  },
+  "template_settings": {
+    "current_template": "",
+    "preset_templates": [
+      "{1}_{2}_{3}",
+      "{1}_{2}",
+      "{2}_{1}",
+      "{1}_111_{2}",
+      "{1}-{2}-{3}",
+      "{1},{2},{3}",
+      "[{1}]{2}({3})"
+    ],
+    "selected_preset_index": 0
+  }
+}
